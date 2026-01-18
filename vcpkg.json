@@ -1,0 +1,8 @@
+{
+  "name": "unified-gtfs-state-estimator",
+  "version": "0.1.0",
+  "dependencies": [
+    "protobuf",
+    "curl"
+  ]
+}
